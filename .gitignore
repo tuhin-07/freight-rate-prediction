@@ -1,0 +1,50 @@
+# Local Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.ipynb_checkpoints/
+
+# Build and test artifacts
+/build/
+/dist/
+*.egg-info/
+.coverage
+.coverage.*
+htmlcov/
+
+# Assessment data and generated deliverables
+/data/
+*.csv
+/*.pdf
+/*.docx
+/*.zip
+/scorer_results/
+/outputs/
+/catboost_info/
+
+# Personal recording notes
+/loom_outline.md
+
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+.aws/
+
+# Editor and operating system files
+.idea/
+.vscode/
+.DS_Store
+._*
+Thumbs.db
+*.swp
+*.swo
+*~
+*.log
+*.tmp

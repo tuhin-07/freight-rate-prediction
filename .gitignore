@@ -21,6 +21,7 @@ htmlcov/
 # Assessment data and generated deliverables
 /data/
 *.csv
+!/validation_predictions.csv
 /*.pdf
 /*.docx
 /*.zip
